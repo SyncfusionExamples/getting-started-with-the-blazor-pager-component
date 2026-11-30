@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-12-01",
+    "temperatureC": -2,
+    "summary": "Chilly"
+  },
+  {
+    "date": "2026-12-02",
+    "temperatureC": 11,
+    "summary": "Cool"
+  },
+  {
+    "date": "2026-12-03",
+    "temperatureC": 18,
+    "summary": "Mild"
+  },
+  {
+    "date": "2026-12-04",
+    "temperatureC": 24,
+    "summary": "Warm"
+  },
+  {
+    "date": "2026-12-05",
+    "temperatureC": 31,
+    "summary": "Hot"
+  }
+]

@@ -9,7 +9,7 @@ The sample showcases client-side paging logic and demonstrates how Pager events 
 ## Key Features
 
 - Uses the `SfPager` component from the [Syncfusion.Blazor.Navigations](https://www.nuget.org/packages/Syncfusion.Blazor.Navigations) package.
-- Uses the `SfListView<TValue>` component from the [Syncfusion.Blazor.Lists](https://www.nuget.org/packages/Syncfusion.Blazor.lists) package.
+- Uses the `SfListView<TValue>` component from the [Syncfusion.Blazor.Lists](https://www.nuget.org/packages/Syncfusion.Blazor.Lists) package.
 - Configures the Pager using the `PageSize` property to control the number of displayed records.
 - Uses the `TotalItemsCount` property to define the total number of available records.
 - Responds to pager navigation actions to update the displayed ListView records.
@@ -19,29 +19,22 @@ The sample showcases client-side paging logic and demonstrates how Pager events 
 ## Prerequisites
 
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 
 ## How to Run the Project
 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the `GettingStarted.sln` solution file.
-3. Restore NuGet packages.
-4. Build the solution.
-5. Run the application using **Ctrl+F5**.
+2. Open the repository folder in Visual Studio.
+3. Open `GettingStarted.sln`, restore NuGet packages, and build the solution.
+4. Run the `GettingStarted` project.
 
 **Visual Studio Code**
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `Server` project directory:
-
-```bash
-cd Server 
-```
-
-4. Restore project dependencies:
+3. From the repository root, restore dependencies:
 
 ```bash
 dotnet restore
@@ -57,21 +50,17 @@ dotnet run
 
 ## Project Structure
 
-- `GettingStarted.sln` — Visual Studio solution file containing the sample projects.
+- `GettingStarted.sln` — Visual Studio solution containing the standalone WebAssembly project.
 
-- `Client/` — Contains the Blazor WebAssembly client application.
+- `GettingStarted.csproj` — .NET 10 standalone Blazor WebAssembly project.
 
-- `Client/Pages/Index.razor` — Main sample page demonstrating Pager and ListView integration.
-  
-- `Server/` — Hosts and serves the Blazor WebAssembly application.
-
-- `Shared/` — Contains shared models and resources used by both the Client and Server projects.
+- `Pages/Home.razor` — Main sample page demonstrating Pager and ListView integration.
 
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- For implementation details, see the [relevant official Syncfusion documentation](https://blazor.syncfusion.com/documentation/pager/getting-started).
+- For implementation details, see the [Syncfusion Pager documentation](https://blazor.syncfusion.com/documentation/pager/getting-started).
 
 ## License
 
