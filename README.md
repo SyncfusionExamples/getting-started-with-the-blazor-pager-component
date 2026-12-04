@@ -26,15 +26,17 @@ The sample showcases client-side paging logic and demonstrates how Pager events 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the repository folder in Visual Studio.
-3. Open `GettingStarted.sln`, restore NuGet packages, and build the solution.
-4. Run the `GettingStarted` project.
+2. Open the `GettingStarted.sln` solution file.
+3. Restore NuGet packages.
+4. Build the solution.
+5. Run the application using **Ctrl+F5**.
 
 **Visual Studio Code**
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. From the repository root, restore dependencies:
+3. Ensure you are in the repository root directory, where the `GettingStarted.csproj` file is located.
+4. Restore project dependencies:
 
 ```bash
 dotnet restore
